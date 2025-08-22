@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "dev": "cd Form-react && npm run dev",
+    "build": "cd Form-react && npm run build",
+    "lint": "cd Form-react && npm run lint",
+    "preview": "cd Form-react && npm run preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11"
+  }
+}
